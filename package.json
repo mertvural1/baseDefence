@@ -1,0 +1,21 @@
+{
+  "name": "base-defence",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0",
+    "@types/three": "^0.158.0"
+  },
+  "dependencies": {
+    "three": "^0.158.0",
+    "gsap": "^3.12.0",
+    "cannon-es": "^0.20.0",
+    "zustand": "^4.4.0"
+  }
+}
